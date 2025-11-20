@@ -1,0 +1,66 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Prata&family=Story+Script&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+a.active hr{
+  display:block
+}
+*{
+    font-family:outfit
+}
+.prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ 
+::-webkit-scrollbar{
+
+  display: none;
+}
+
+  a.active{
+    background-color: blue;
+    color: black;
+  }
+
+   */
+
+
+   /* ✅ Import fonts from Google */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Prata&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Active link underline */
+a.active hr {
+  display: block;
+}
+
+/* ✅ Global font (make sure it's imported above) */
+* {
+  font-family: "Outfit", sans-serif;
+}
+
+/* ✅ Prata font class */
+.prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ✅ Hide scrollbar (only in WebKit browsers) */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* ✅ Active link background */
+a.active {
+  background-color: blue;
+  color: black;
+}
+
+
